@@ -1,5 +1,5 @@
-# importing custom math functions, from math module
-from math import Math
+# importing custom arithmetic functions
+from arithmetic_ops import Math
 
 # creating the object for the functions
 a = Math(3)

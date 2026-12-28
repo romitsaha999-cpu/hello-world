@@ -5,10 +5,7 @@ subtraction, multiplication, and division.
 
 ## Features
 
-- `Math.add(a, b)` for addition
-- `Math.sub(a, b)` for subtraction
-- `Math.mul(a, b)` for multiplication
-- `Math.div(a, b)` for division
+- Addition, subtraction, multiplication, and division through Python operators
 
 ## Requirements
 
@@ -31,11 +28,12 @@ python3 code.py
 You can also use the `Math` class directly:
 
 ```python
-from math import Math
+from arithmetic_ops import Math
 
-calculator = Math()
-print(calculator.add(2, 3))  # 5
-print(calculator.sub(5, 2))  # 3
-print(calculator.mul(4, 3))  # 12
-print(calculator.div(8, 2))  # 4.0
+first = Math(8)
+second = Math(2)
+print(first + second)  # 10
+print(first - second)  # 6
+print(first * second)  # 16
+print(first / second)  # 4.0
 ```
