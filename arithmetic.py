@@ -2,8 +2,8 @@
 from math import Math
 
 # creating the object for the functions
-math = Math()
-
+a = Math(3)
+b = Math(3)
 # appling the functions
-print(math.add(a=2, b=3))
-print(math.sub(3, 3))
+print(a + b)
+print(a - b)

@@ -3,20 +3,26 @@ class Math:
     This replicates simple arithmetic functions: +,-,*,/
     """
 
-    def __init__(self):
-        pass
+    def __init__(self, num: int):
+        self.num = num
 
-    def add(self, a: int, b: int):
-        return a + b
+    def __add__(self, other: Math):
+        return self.num + other.num
 
-    def sub(self, a: int, b: int):
-        return a - b
+    def __sub__(self, other: Math):
+        return self.num - other.num
 
-    def mul(self, a: int, b: int):
-        return a * b
+    def __mul__(self, other: Math):
+        return self.num * other.num
 
-    def div(self, a: int, b: int):
+    def __truediv__(self, other: Math):
         try:
-            return a / b
+            return self.num / other.num
         except ZeroDivisionError:
             return "cannot divide because denominator is 0."
+
+    def __floordiv__(self, other: Math):
+            try:
+                return self.num // other.num
+            except ZeroDivisionError:
+                return "cannot divide because denominator is 0."
