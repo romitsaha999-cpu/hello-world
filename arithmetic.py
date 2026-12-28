@@ -7,3 +7,6 @@ b = Math(3)
 # appling the functions
 print(a + b)
 print(a - b)
+print(a / b)
+print(a // b)
+print(a * b)
